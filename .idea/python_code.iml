@@ -6,6 +6,8 @@
       <excludeFolder url="file://$MODULE_DIR$/FastAPI/FastAPI_first/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/FastAPI/fastapi-rbac-admin/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/FastAPI/toutiao_backend/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/LangChain/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/hm-insurance/agent-service/.venv" />
     </content>
     <orderEntry type="jdk" jdkName="myenv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />

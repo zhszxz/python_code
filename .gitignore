@@ -207,3 +207,66 @@ marimo/_lsp/
 __marimo__/
 
 *.pkl
+
+# -----------------------------------------------------------------------------
+# Node.js / 前端（Vue、React + Vite）
+# -----------------------------------------------------------------------------
+node_modules/
+.pnpm-store/
+.pnp
+.pnp.*
+
+# 构建产物（dist/ 已在上面 Distribution 段落中统一忽略，此处补充其它常见目录）
+.vite/
+.turbo/
+.parcel-cache/
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+storybook-static/
+
+# TypeScript / Lint 增量缓存
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+vite.config.*.timestamp-*
+
+# npm / yarn / pnpm 调试日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 前端测试覆盖率（Python 段落中的 coverage.xml / htmlcov 之外补充 JS 侧目录）
+coverage/
+cypress/videos/
+cypress/screenshots/
+playwright-report/
+test-results/
+
+# -----------------------------------------------------------------------------
+# 本地环境变量（.env 已在 Environments 段落忽略，这里补充变体；.env.example 仍会提交）
+# -----------------------------------------------------------------------------
+.env.local
+.env.*.local
+
+# -----------------------------------------------------------------------------
+# 数据库 / 本地数据文件
+# -----------------------------------------------------------------------------
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+
+# -----------------------------------------------------------------------------
+# 操作系统 / 编辑器临时文件
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
